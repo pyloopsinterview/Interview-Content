@@ -1,0 +1,6 @@
+ProfileName: AmritPal(Raj)
+
+Interviewer_Name: Apparao Kushalrao Hawanna 
+                  Gaiiwad Sharad Abarao
+
+Python Django Backend Developer

@@ -1,0 +1,7 @@
+ProfileName: Amritpal(Raj)
+
+Interviewer_Name: Yogesh Rathore
+                  Oleksandr korzh
+
+Python Django Bakend Lead Developer 
+
