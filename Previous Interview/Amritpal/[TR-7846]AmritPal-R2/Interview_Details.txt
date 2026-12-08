@@ -1,0 +1,5 @@
+ProfileName: Amritpal(Raj)
+
+InterviewerName:Sandeep govindaiah
+
+Python Django Backend Lead Developer
